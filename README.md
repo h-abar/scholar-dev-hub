@@ -210,6 +210,7 @@
 
 ### <a id="evaluation-observability-guardrails"></a>Evaluation, Observability & Guardrails
 
+- [Agent QA](https://github.com/vostride/agent-qa) - Runs natural-language web and mobile tests with persistent memory, self-healing selectors, and failure evidence.
 - [LangSmith](https://smith.langchain.com) - Trace, evaluate, and monitor LLM apps and multi-agent workflows.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source, self-hostable LLM observability and evals.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source LLM tracing and evaluation toolkit.
